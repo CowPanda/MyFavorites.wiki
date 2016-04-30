@@ -1,5 +1,5 @@
 #### 格式
-> HTTP1.0 POS /pay
+> HTTP1.0 POST /pay
 
 #### 参数
 
