@@ -1,3 +1,3 @@
 #### Pay 
 
-* [支付接口](/api-pay)
+* [支付接口](https://github.com/CowPanda/MyFavorites/wiki/api-pay)
